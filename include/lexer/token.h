@@ -203,6 +203,10 @@ typedef enum {
  * @todo Add an error code or message for tokens that report invalid input.
  */
 typedef struct {
+    /* 
+     * TODO: make fields private too
+     * */
+
     /** Kind of token, one of the values of TokenType. */
     TokenType type;
 

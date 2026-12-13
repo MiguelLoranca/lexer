@@ -104,6 +104,11 @@ typedef enum {
  * @invariant length <= capacity
  */
 typedef struct TokenArr {
+    /*
+     * TODO: have to make these fields
+     * private as i did in the Lexer strcut
+     * */
+
     /**
      * @brief Heap-allocated buffer with room for @c capacity tokens.
      *
