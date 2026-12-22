@@ -16,7 +16,7 @@ API, so you can clone it, build it, and use it from your own `main.c`.
 ## Clone and build
 
 ```sh
-git clone https://github.com/RobloxCode/lexer.git
+git clone https://github.com/MiguelLoranca/lexer.git
 cd lexer
 make
 ```
